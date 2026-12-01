@@ -15,6 +15,8 @@ from app.tools.task import (
     list_tasks,
     update_task,
     complete_task,
+    cancel_task,
+    restore_task,
 )
 
 from app.tools.event import (
@@ -49,6 +51,8 @@ TOOLS = {
     "list_tasks": list_tasks,
     "update_task": update_task,
     "complete_task": complete_task,
+    "cancel_task": cancel_task,
+    "restore_task": restore_task,
 
     "create_event": create_event,
     "get_event": get_event,
